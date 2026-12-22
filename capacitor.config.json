@@ -1,0 +1,8 @@
+{
+  "appId": "com.simplebudget.app",
+  "appName": "Simple Budget",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

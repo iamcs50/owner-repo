@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { addExpense, addWallet, createInitialState, getWalletBalance } from '../src/budget.js';
+import { addExpense, addWallet, createInitialState, getWalletBalance } from '../www/src/budget.js';
 
 test('adds a wallet with an initial balance', () => {
   const state = addWallet(createInitialState(), { id: 'wallet-1', name: 'Cash', initialBalance: 100 });
